@@ -1,0 +1,11 @@
+{
+  "name": "sorry-chocolate-landing-page",
+  "version": "1.0.0",
+  "description": "An interactive landing page asking for forgiveness with chocolate physics and escaping popups.",
+  "scripts": {
+    "dev": "python3 -m http.server 8080"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

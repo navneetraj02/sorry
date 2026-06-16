@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>I'm Sorry 🥺 Please Forgive Me</title>
+  
+  <!-- Modern Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@1,700&display=swap" rel="stylesheet">
+  
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Fullscreen Chocolate Background & Overlay -->
+  <div class="background-container">
+    <div class="background-image"></div>
+    <div class="background-overlay"></div>
+  </div>
+
+  <!-- Falling Chocolates Canvas -->
+  <canvas id="chocolateCanvas"></canvas>
+
+  <!-- Interactive App Container -->
+  <main class="app-container">
+    
+    <!-- Dialog 1: The Forgive Dialog (Sweet Offer) -->
+    <div id="popupForgive" class="window-popup popup-forgive active">
+      <div class="window-header">
+        <div class="window-dots">
+          <span class="window-dot dot-red"></span>
+          <span class="window-dot dot-yellow"></span>
+          <span class="window-dot dot-green"></span>
+        </div>
+        <span class="window-title">Peace_Treaty.txt 💝</span>
+      </div>
+      <div class="window-body">
+        <div class="popup-icon heart-icon">💝</div>
+        <h2>Sweet Proposal</h2>
+        <p>A sincere peace offering is waiting. Will you choose happiness?</p>
+        <button id="btnAccept" class="btn btn-accept">I will always forgive you ✨</button>
+      </div>
+    </div>
+
+    <!-- Dialog 2: The Reject Dialog (Error Alert - Escapes) -->
+    <div id="popupReject" class="window-popup popup-reject active">
+      <div class="window-header">
+        <div class="window-dots">
+          <span class="window-dot dot-red"></span>
+          <span class="window-dot dot-yellow"></span>
+          <span class="window-dot dot-green"></span>
+        </div>
+        <span class="window-title">System Error: Grudge.exe ⚠️</span>
+      </div>
+      <div class="window-body">
+        <div class="popup-icon error-icon">❌</div>
+        <h2>Anger Alert!</h2>
+        <p>Critical levels of stubbornness detected. Activating defense systems.</p>
+        <button id="btnReject" class="btn btn-reject">Won't forgive you 😤</button>
+      </div>
+    </div>
+
+    <!-- Success Landing Page (Hidden Initially) -->
+    <section id="successCard" class="card success-card">
+      <div class="sparkles-container"></div>
+      <div class="success-icon">💖</div>
+      <h1 class="success-title">Yay! Thank you! 🥰</h1>
+      <div class="success-message">
+        You are the best <span class="highlight-text">miss beautiful</span>
+      </div>
+      <p class="success-footer">Sending you a lifetime supply of virtual chocolates! 🍫✨</p>
+      <button id="btnRestart" class="btn btn-restart">Start Over 💝</button>
+    </section>
+
+  </main>
+
+  <!-- Main JavaScript Logic -->
+  <script src="app.js"></script>
+</body>
+</html>
